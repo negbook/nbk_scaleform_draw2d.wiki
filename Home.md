@@ -12,3 +12,23 @@ nbk_scaleform_draw2d_stream
 start nbk_scaleform_draw2d
 ```
 It will also load the dependencies stream files: 'nbk_scaleform_draw2d_stream'
+
+## Do not:
+```
+RequestStreamedTextureDict
+RequestScaleformMovie
+```
+before using them:  
+```
+DrawSpriteS
+DrawPageS
+DrawSpriteSF
+DrawPageSF
+```
+## Not Suggest 
+Do not Put them into a loop
+```
+while true do 
+   ...
+end 
+```
