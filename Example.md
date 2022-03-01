@@ -1,4 +1,5 @@
-[Preview](https://www.youtube.com/watch?v=2dRMASmbJhQ)
+
+[![Preview](https://img.youtube.com/vi/2dRMASmbJhQ/0.jpg)](https://www.youtube.com/watch?v=2dRMASmbJhQ)
 ```
 test = 1
 CreateThread(function() 
