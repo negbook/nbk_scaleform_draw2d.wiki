@@ -121,6 +121,8 @@ DrawTextSF("hello","hello",0.09,0.42000003679297,0.36500004290554,255,255,255,25
 end)
 ```
 
+# [Text Format](https://docs-backend.fivem.net/docs/game-references/text-formatting/)
+
 #  Auto Labels 
 ```
 DrawTextS("~y~~h~he %NBK_CUSTOM1% %NBK_CUSTOM2% %NBK_CUSTOM3% ~n~ %FACE_TITLE% ~ws~ ~ws~ ~ws~",0.09,0.30000002339233,0.36500004290554)
