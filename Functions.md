@@ -92,7 +92,7 @@ DrawCursorState("hand")
 DrawCursorState("arrow")
 DrawCursorState("text")
 DrawCursorState("busy")
-SetDebugMode(true) --  / false --drawing helper
+SetDebugMode(true) --  / false --drawing helper,I have no mention about this
 DrawSelectionHook(true,cb) --Global Callback
 ```
 
