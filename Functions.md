@@ -123,10 +123,18 @@ end)
 
 #  Auto Labels 
 ```
-DrawTextS("~y~~h~he %NBK_CUSTOM2% ~n~ %FACE_TITLE% ~ws~ ~ws~ ~ws~",0.09,0.30000002339233,0.36500004290554)
+DrawTextS("~y~~h~he %NBK_CUSTOM1% %NBK_CUSTOM2% %NBK_CUSTOM3% ~n~ %FACE_TITLE% ~ws~ ~ws~ ~ws~",0.09,0.30000002339233,0.36500004290554)
 Wait(5000)
 AddTextEntry("NBK_CUSTOM2","HELLO2"..math.random(15,666))
 Wait(5000)
 AddTextEntry("FACE_TITLE","HELLO2"..math.random(15,666))
+CreateThread(function()
+	while true do Wait(100)
+		
+		AddTextEntry("NBK_CUSTOM1","HELLO"..math.random(0,150))
+		AddTextEntry("NBK_CUSTOM2","HELLO2"..math.random(15,666))
+		AddTextEntry("NBK_CUSTOM3","HELLO3"..math.random(32,1523))
+	end 
+end)
 ```
 
