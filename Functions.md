@@ -1,5 +1,5 @@
 Welcome to the nbk_scaleform_draw2d wiki!
-# Import:
+# Import(make sure put it into a thread):
 ```
 load(LoadResourceFile("nbk_scaleform_draw2d", 'import'))()
 ```
